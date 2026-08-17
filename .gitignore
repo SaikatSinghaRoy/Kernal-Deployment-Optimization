@@ -1,0 +1,43 @@
+# xv6 build artifacts
+*.o
+*.d
+*.asm
+*.img
+*.fs
+*.out
+*.log
+
+# compiled binaries / generated files
+_*
+*.aux
+*.dvi
+*.pdf
+
+# editor / OS metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# local build directories
+/bin/
+/build/
+/out/
+
+# kernel-specific generated files
+fs.img
+xv6.img
+kernel
+initcode
+mkfs
+
+# If you use bochs/gdb/qemu debugging artifacts
+bochs.out
+core
+core.*
+
+# Git metadata (if ever created in project folders)
+.git/
